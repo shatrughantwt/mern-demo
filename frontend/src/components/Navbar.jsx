@@ -1,23 +1,26 @@
-import React from 'react'
+import { NavLink } from "react-router-dom"
 
-const Navbar = () => {
+export default function Navbar() {
   return (
-    <>
     <header>
-        <div>
-            <div>
-                <a href=""></a>
-            </div>
+        <div className="flex justify-around">
+            <div>Boruto</div>
             <nav>
-                <li><a href="/"></a>Home</li>
-                <li><a href="/about"></a>About</li>
-                <li><a href="/contact"></a>Contact</li>
-                <li><a href="/service"></a>Service</li>
+                <ul className="flex gap-6">
+                    <li><NavLink to="/">Home</NavLink></li>
+                    <li><NavLink to="/about">About</NavLink></li>
+                    <li><NavLink to="/contact">Contact</NavLink></li>
+                    <li><NavLink to="/service">Service</NavLink></li>
+                    
+                </ul>
             </nav>
+            <div>
+                <ul className="flex gap-6">
+                    <li><NavLink to="/register">Register</NavLink></li>
+                    <li><NavLink to="/login">Login</NavLink></li>
+                </ul>
+            </div>
         </div>
     </header>
-    </>
   )
 }
-
-export default Navbar

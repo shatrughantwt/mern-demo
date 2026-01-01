@@ -1,11 +1,9 @@
 import React from 'react'
 
-const Home = () => {
+export default function Home() {
   return (
     <div>
-      <h1>Home</h1>
+      This is a Home Page
     </div>
   )
 }
-
-export default Home

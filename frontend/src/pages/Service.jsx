@@ -1,11 +1,9 @@
 import React from 'react'
 
-const Service = () => {
+export default function Service() {
   return (
     <div>
-      <h1>Service</h1>
+      This is a Service Page
     </div>
   )
 }
-
-export default Service
